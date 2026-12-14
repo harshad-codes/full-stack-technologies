@@ -1,4 +1,3 @@
-
 # Study Experiment: Full Stack Development – Tools and Techniques
 
 **Date:** 07 December 2026
@@ -33,39 +32,46 @@ flowchart TB
 ## 4. Tools Used in Full Stack Development
 
 ### 4.1 Front-End Tools
+
 - **HTML:** Defines the structure of web pages.
 - **CSS / Bootstrap:** Provides styling and responsive design.
 - **JavaScript:** Adds interactivity.
 - **React.js / Angular:** Used for building user interfaces.
 
 ### 4.2 Back-End Tools
+
 - **Node.js:** JavaScript runtime environment.
 - **Express.js:** Framework for server-side routing and APIs.
 - **Spring Boot / Django:** Alternative back-end frameworks.
 
 ### 4.3 Database Tools
+
 - **MongoDB:** NoSQL database.
 - **MySQL / PostgreSQL:** Relational SQL databases.
 
 ### 4.4 Development Tools
-- **VS Code:** Code editor.
+
+- **VS Code / IntelliJ IDEA:** Code editors and IDEs.
 - **Git and GitHub:** Version control and collaboration.
 - **Postman:** API testing.
 - **npm:** Package manager.
 
 ### 4.5 Deployment Tools
+
 - **Docker:** Application containerization.
 - **Heroku / Netlify / AWS:** Application hosting and deployment platforms.
 
 ## 5. Popular Full Stack Development Stacks
 
 ### 5.1 MERN Stack
+
 - **M:** MongoDB – Database
 - **E:** Express.js – Back-end framework
 - **R:** React.js – Front-end library
 - **N:** Node.js – Runtime environment
 
 ### 5.2 MEAN Stack
+
 - **M:** MongoDB – Database
 - **E:** Express.js – Back-end framework
 - **A:** Angular – Front-end framework
@@ -76,10 +82,10 @@ flowchart TB
 ```mermaid
 flowchart TB
     subgraph MERN["MERN STACK"]
-        M1["MongoDB"] --> E1["Express.js"] --> R["React.js"] --> N1["Node.js"]
+        R["React.js<br/>Front End"] <--> E1["Express.js on Node.js<br/>Back End"] <--> M1["MongoDB<br/>Database"]
     end
     subgraph MEAN["MEAN STACK"]
-        M2["MongoDB"] --> E2["Express.js"] --> A["Angular"] --> N2["Node.js"]
+        A["Angular<br/>Front End"] <--> E2["Express.js on Node.js<br/>Back End"] <--> M2["MongoDB<br/>Database"]
     end
 ```
 
@@ -88,9 +94,9 @@ flowchart TB
 ## 6. Techniques Used in Full Stack Development
 
 1. **Client–Server Communication:** Uses HTTP methods such as GET, POST, PUT and DELETE.
-2. **RESTful API Design:** Enables communication between front end and back end using JSON.
+2. **RESTful API Design:** Enables communication between front end and back end, commonly using JSON.
 3. **MVC Architecture:** Separates an application into Model, View and Controller.
-4. **Authentication and Authorization:** Uses JWT and sessions for secure access.
+4. **Authentication and Authorization:** Uses JWT or sessions for secure access.
 5. **Responsive Design:** Makes applications suitable for different screen sizes.
 6. **Version Control:** Uses Git operations such as commit, push, pull and branch.
 7. **Testing and Debugging:** Uses unit testing, Postman and browser developer tools.
